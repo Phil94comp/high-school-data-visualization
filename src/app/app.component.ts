@@ -13,7 +13,7 @@ Chart.register(...registerables);
 })
 export class AppComponent implements OnInit{
   public studentTrack: any = {
-      type: 'pie',
+    type: 'pie',
       data: {
         labels: [
           'College',
@@ -53,7 +53,7 @@ export class AppComponent implements OnInit{
       datasets: [
         {
         label: 'College Acceptance by percentage',
-        data: [75, 25],
+        data: [75, 67],
         backgroundColor: [
           'rgb(137, 81, 41)',
           'rgb(0, 71, 171)'
@@ -89,7 +89,7 @@ export class AppComponent implements OnInit{
       datasets: [
         {
         label: 'Math proficiency percentage',
-        data: [90, 45],
+        data: [90, 70],
         backgroundColor: [
           'rgb(0, 71, 171)',
           'rgb(0, 71, 171)'
@@ -102,7 +102,7 @@ export class AppComponent implements OnInit{
         },
         {
           label: 'Reading proficiency percentage',
-          data: [92, 50],
+          data: [92, 81],
           backgroundColor: [
             'rgb(137, 81, 41)',
             'rgb(137, 81, 41)'

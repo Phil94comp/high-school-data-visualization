@@ -80,16 +80,16 @@ app-footer {
   }
 
   .chart-container {
-    height: 19rem;
-    width: 19rem;
-    margin-left: 6rem;
+    height: 29rem;
+    width: 29rem;
+    margin-left: 1rem;
   }
 
   .college-acceptance-chart, .math-and-reading-proficiency-chart, .scholarships-chart, .financial-aid-chart{
-    height: 24rem;
-    width: 24rem;
-    margin-left: 4rem;
-    margin-bottom: -7.625rem;
+    height: 31rem;
+    width: 31rem;
+    margin-left: 0rem;
+    margin-bottom: -10.625rem;
   }
 
   img {
